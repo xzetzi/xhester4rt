@@ -1,0 +1,1 @@
+function fit(){const m=document.querySelector('main'),s=document.documentElement.clientWidth/1440;m.style.zoom=s}fit();addEventListener('resize',fit)
